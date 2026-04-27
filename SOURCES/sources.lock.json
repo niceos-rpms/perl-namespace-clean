@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "namespace-clean-0.27.tar.gz",
+      "gost12": "2df32c7b75c136ac57369498ec423f4d03985a2d9f67cc7fcc6bd2a9ec2c4613",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "namespace-clean-0.27.tar.gz",
+      "remote_url": "https://cpan.metacpan.org/authors/id/R/RI/RIBASUSHI/namespace-clean-0.27.tar.gz",
+      "sha256": "8a10a83c3e183dc78f9e7b7aa4d09b47c11fb4e7d3a33b9a12912fd22e31af9d",
+      "size": 17801,
+      "token": "https://cpan.metacpan.org/authors/id/R/RI/RIBASUSHI/namespace-clean-0.27.tar.gz",
+      "wanted": "namespace-clean-0.27.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "perl-namespace-clean",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "0.27-1",
+    "name": "perl-namespace-clean",
+    "release": "1",
+    "version": "0.27"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "perl-namespace-clean.spec",
+    "gost12": "0dc927fcbff2014dbfcda21da0d91ada6c49db4cd36a84136bd8841a0388b6bd",
+    "preprocessed_sha256": "7ef5e6ea495766894326f421ab9d58cd6431c6aa240e1a0f75c5d07779f3523d",
+    "sha256": "4d15ea3ca72800c2f9576b7f1d7790b1e53237d21a52a487a5444203dad4b159"
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/namespace-clean"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-namespace-clean",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-namespace-clean"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.27-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "4d15ea3ca72800c2f9576b7f1d7790b1e53237d21a52a487a5444203dad4b159"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "e5d9ae39929dc08d56677617eba8dca51614b979df490c6f720ec4c11899a0f7"
+        }
+      ],
+      "purl": "pkg:rpm/perl-namespace-clean@0.27-1",
+      "type": "library",
+      "version": "0.27-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "8a10a83c3e183dc78f9e7b7aa4d09b47c11fb4e7d3a33b9a12912fd22e31af9d"
+        }
+      ],
+      "name": "namespace-clean-0.27.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://cpan.metacpan.org/authors/id/R/RI/RIBASUSHI/namespace-clean-0.27.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "namespace-clean-0.27.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://metacpan.org/release/namespace-clean"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-1.0-or-later OR Artistic-1.0-Perl"
+          }
+        }
+      ],
+      "name": "perl-namespace-clean",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "perl-namespace-clean"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "0.27-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "4d15ea3ca72800c2f9576b7f1d7790b1e53237d21a52a487a5444203dad4b159"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "e5d9ae39929dc08d56677617eba8dca51614b979df490c6f720ec4c11899a0f7"
+        }
+      ],
+      "purl": "pkg:rpm/perl-namespace-clean@0.27-1",
+      "type": "library",
+      "version": "0.27-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "perl-namespace-clean",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "0.27-1",
+        "old": "0.27-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "perl-namespace-clean",
+        "old": "perl-namespace-clean"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "0.27",
+        "old": "0.27"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "namespace-clean-0.27.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "4d15ea3ca72800c2f9576b7f1d7790b1e53237d21a52a487a5444203dad4b159",
+      "exists_in_core": true,
+      "new_sha256": "4d15ea3ca72800c2f9576b7f1d7790b1e53237d21a52a487a5444203dad4b159",
+      "old_lock_sha256": "4d15ea3ca72800c2f9576b7f1d7790b1e53237d21a52a487a5444203dad4b159"
+    },
+    "spec_file": "perl-namespace-clean.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "perl-namespace-clean",
+  "run_id": "20260427T175349Z"
+}
